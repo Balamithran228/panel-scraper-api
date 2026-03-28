@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Output images
+*.png
+output.png
+test_output.png
+test_output_v2.png
+test_output_v3.png
+test_aquareader_net.png
+test_www_mangaread_org.png
+
+# My testing script
+test_scrape.py
+test_page.html

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sites": {
+    "asuracomic.net": {
+      "aliases": ["asuracomic.net", "asurascans.com"],
+      "engine": "asura",
+      "selector": "div.py-8 img",
+      "requires_js": true
+    },
+
+    "flamecomics.xyz": {
+      "aliases": ["flamecomics.xyz"],
+      "engine": "madara",
+      "selector": ".reading-content img"
+    },
+
+    "mangaread.org": {
+      "aliases": ["mangaread.org"],
+      "engine": "madara",
+      "selector": ".reading-content img"
+    },
+
+    "kunmanga.com": {
+      "aliases": ["kunmanga.com"],
+      "engine": "madara",
+      "selector": ".reading-content img"
+    },
+
+    "aquareader.net": {
+      "aliases": ["aquareader.net"],
+      "engine": "madara",
+      "selector": ".reading-content img"
+    }
+  }
+}
